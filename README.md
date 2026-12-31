@@ -1,2 +1,2 @@
 # technical-challenge
-Sophia Williams Technical challenge for Starling bank
+Sophia Williams Technical challenge for a bank
